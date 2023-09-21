@@ -1,1 +1,1 @@
-Welcome to the ENG-stiens-soen341projectF2023 wiki!
+Plan for sprint 2: 
