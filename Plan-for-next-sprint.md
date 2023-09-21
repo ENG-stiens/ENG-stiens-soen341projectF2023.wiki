@@ -14,7 +14,7 @@ MODIFY given actual due date and delivery instructions for sprint 2
 3. Begin initial testing and bug fixing for the implemented functionalities.
 4. Maintain clear communication and collaboration within the team.
 
-**Week 1:**
+***Week 1:***
 
 **Day 1-3**
 - **Objective:** Sprint Planning and Task Allocation
