@@ -25,20 +25,20 @@
   - Regularly commit code and push to the repository.
   - Review and help team members if they face any roadblocks.
 
-**Week 2:**
+***Week 2:***
 - **Objective:** Continue Implementation
   - Continue coding and working on the selected functionalities.
   - Make sure code is well-documented and includes comments.
   - Perform code reviews to maintain code quality.
   - Update the project documentation if necessary.
 
-**Week 3**
+***Week 3***
 - **Objective:** Initial Testing and Bug Fixing
   - Begin testing the implemented functionalities.
   - Identify and document any bugs or issues.
   - Fix critical bugs immediately.
 
-**Week 4**
+***Week 4***
 **Day 1-3**
 - **Objective:** Finalize Implementation
   - Complete the coding and testing of the selected functionalities.
