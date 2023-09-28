@@ -39,6 +39,7 @@
   - Fix critical bugs immediately.
 
 ***Week 4***
+
 **Day 1-3**
 - **Objective:** Finalize Implementation
   - Complete the coding and testing of the selected functionalities.
