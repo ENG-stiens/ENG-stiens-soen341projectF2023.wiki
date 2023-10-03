@@ -4,10 +4,10 @@
 
 **Objectives:**
 1. Implement core features based on the user stories defined in Sprint 1:
-   a. Search for properties
-   b. Requests for visits to properties
-   c. CRUD operations on properties
-   d. CRUD operations on brokers
+   - Search for properties
+   - Requests for visits to properties
+   - CRUD operations on properties
+   - CRUD operations on brokers
 2. Ensure that all team members are aligned with the development tasks and that code is well-documented and tested.
 3. Begin initial testing and bug fixing for the implemented functionalities.
 4. Maintain clear communication and collaboration within the team.
