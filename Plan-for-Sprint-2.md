@@ -3,31 +3,38 @@
 **Duration:** 4 weeks (Start Date: September 29 2023, End Date: October 27 2023 ) - tentative
 
 **Objectives:**
-1. Implement two key functionalities based on the user stories defined in Sprint 1.
+1. Implement core features based on the user stories defined in Sprint 1:
+   a. Search for properties
+   b. Requests for visits to properties
+   c. CRUD operations on properties
+   d. CRUD operations on brokers
 2. Ensure that all team members are aligned with the development tasks and that code is well-documented and tested.
 3. Begin initial testing and bug fixing for the implemented functionalities.
 4. Maintain clear communication and collaboration within the team.
+5. Write 2 acceptance tests for user stories identified in Sprint 1.
+6.Set up Continuous Integration for automated unit tests.
+7. Plan for Sprint 3 features.
 
 ***Week 1:***
 
 **Day 1-3**
 - **Objective:** Sprint Planning and Task Allocation
   - Hold a sprint planning meeting to review the user stories from Sprint 1.
-  - Select two functionalities for implementation.
-  - Break down the selected functionalities into smaller tasks and estimate effort.
+  - Select and break down tasks for implementing Search for properties and Requests for visits to properties.
+  - Estimate effort.
   - Assign tasks to team members based on their knowledge and availability.
+  - Create feature branches for each functionality
 
 **Day 4-7**
 - **Objective:** Start Implementation
-  - Begin coding for the selected functionalities.
+  - Begin coding for Search for properties and Requests for visits to properties.
   - Ensure adherence to coding standards and best practices.
-  - Create feature branches; copy of main codebase, to work on feature development. Once done it will be merged to main branch.
   - Regularly commit code and push to the repository.
   - Review and help team members if they face any roadblocks.
 
 ***Week 2:***
 - **Objective:** Continue Implementation
-  - Continue coding and working on the selected functionalities.
+  - Implement CRUD operations on properties and CRUD operations on brokers
   - Make sure code is well-documented and includes comments.
   - Perform code reviews to maintain code quality.
   - Update the project documentation if necessary.
@@ -51,6 +58,7 @@
   - Gather feedback from team members.
   - Conduct a retrospective meeting to discuss what went well and what could be improved in the next sprint.
   - Update the project backlog with any new user stories or tasks based on the feedback received.
+  - Write and document 2 acceptance tests for user stories from Sprint 1.
   - Make a plan for the next sprint (Sprint 3). 
 
 **Dependencies:**
@@ -58,6 +66,6 @@
 - Availability of team members for communication and collaboration.
 - Access to the necessary development environment, tools, and resources.
 - Quality Assurance (QA) of features before release. 
-
+- Setting up Continuous Integration for automated unit tests.
 
 
