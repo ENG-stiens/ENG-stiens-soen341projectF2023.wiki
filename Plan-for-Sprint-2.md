@@ -1,6 +1,6 @@
 **Sprint 2 Plan: Implementing 2 Functionalities**
 
-**Duration:** 4 weeks (Start Date: September 29 2023, End Date: October 27 2023 ) - tentative
+**Duration:** 4 weeks (Start Date: September 29 2023, End Date: October 27 2023 )
 
 **Objectives:**
 1. Implement core features based on the user stories defined in Sprint 1:
