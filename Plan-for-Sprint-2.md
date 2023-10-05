@@ -12,7 +12,7 @@
 3. Begin initial testing and bug fixing for the implemented functionalities.
 4. Maintain clear communication and collaboration within the team.
 5. Write 2 acceptance tests for user stories identified in Sprint 1.
-6.Set up Continuous Integration for automated unit tests.
+6. Set up Continuous Integration for automated unit tests.
 7. Plan for Sprint 3 features.
 
 ***Week 1:***
@@ -27,14 +27,15 @@
 
 **Day 4-7**
 - **Objective:** Start Implementation
-  - Begin coding for Search for properties and Requests for visits to properties.
+  - Begin implementation and coding of functionalities. 
   - Ensure adherence to coding standards and best practices.
   - Regularly commit code and push to the repository.
   - Review and help team members if they face any roadblocks.
+  - Set up continuous integration (CI) pipeline. 
 
 ***Week 2:***
 - **Objective:** Continue Implementation
-  - Implement CRUD operations on properties and CRUD operations on brokers
+  - Continue implementing the core features. 
   - Make sure code is well-documented and includes comments.
   - Perform code reviews to maintain code quality.
   - Update the project documentation if necessary.
