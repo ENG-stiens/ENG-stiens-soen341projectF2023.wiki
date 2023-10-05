@@ -1,4 +1,4 @@
-**Sprint 2 Plan: Implementing 2 Functionalities**
+**Sprint 2 Plan: Implementing Core Features**
 
 **Duration:** 4 weeks (Start Date: September 29 2023, End Date: October 27 2023 )
 
@@ -20,7 +20,7 @@
 **Day 1-3**
 - **Objective:** Sprint Planning and Task Allocation
   - Hold a sprint planning meeting to review the user stories from Sprint 1.
-  - Select and break down tasks for implementing Search for properties and Requests for visits to properties.
+  - Select and break down tasks for implementing the 4 core features.
   - Estimate effort.
   - Assign tasks to team members based on their knowledge and availability.
   - Create feature branches for each functionality
