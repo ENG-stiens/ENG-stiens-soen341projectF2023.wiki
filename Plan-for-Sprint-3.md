@@ -1,4 +1,4 @@
-### Sprint 2 Plan: Implementing 3 Features
+### Sprint 3 Plan: Implementing 3 Features
  
 
 Duration: 2 weeks (Start Date: October 28 2023, End Date: November 10 2023 )
