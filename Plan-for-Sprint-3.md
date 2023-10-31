@@ -19,6 +19,7 @@ submitted shows the my information, and the amount offered.
 3. As a homebuyer/renter/broker, I want to see the the status of my offer.
 
 ### Task Breakdown
+Google Drive link: https://docs.google.com/spreadsheets/d/1rvnhE44HMPq_hImvj7zi-SIcMi8wuNMDKj-9SvoF3rY/edit?usp=sharing
 
 
 
@@ -28,10 +29,11 @@ submitted shows the my information, and the amount offered.
 
 
 ### Project Timeline
+Google Drive link: https://docs.google.com/spreadsheets/d/14gxLqM7sLZmr1zcYJB2dzXCJ8U9iVKRcIyCLY2TmjOM/edit?usp=sharing
 
 <img width="524" alt="image" src="https://github.com/ENG-stiens/ENG-stiens-soen341projectF2023/assets/133712441/e2a0f3cd-ed0e-4381-bf47-12147b6363a4">
 
- **The project is divided in 5 phases:** <br> <br>
+ **The Sprint is divided in 5 phases:** <br> <br>
 **Phase 1: Project Planning and Initiation** <br>
 - We will have a meeting to ensure that all team members are aligned with the development tasks and that code is well-documented and tested.
 <br> 
