@@ -5,13 +5,15 @@ Objectives:
 Implement core features based on the user stories defined in Sprint 3:
 
 - Mortgage Calculator
-- 
-- User Stories to Implement:
+- Bookmarks
+- Profiles
 
-As a homebuyer or renter, I want to search for brokers by their name and last name and suggestions of brokers should appear when I type for fast access.
-As a homebuyer/renter, I want to submit an offer to buy a property and the offer submitted shows the my information, and the amount offered.
-As a homebuyer/renter/broker, I want to see the the status of my offer.
-[Task Breakdown](https://github.com/ENG-stiens/ENG-stiens-soen341projectF2023/wiki/Plan-for-Sprint-3#task-breakdown)
+**User Stories to Implement:**
+
+- As a homebuyer, I want to have a mortgage calculator to predict my expenses if I am purchasing a house.
+- As a homebuyer/renter, I want to have bookmarks where I can save houses for fast access. 
+- As a homebuyer/renter/broker, I want to have a page that displays my personal information
+
 
 
 <img width="923" alt="image" src="https://github.com/ENG-stiens/ENG-stiens-soen341projectF2023/assets/133712441/07979719-4047-49af-aaec-2073fda9a001">
