@@ -12,7 +12,7 @@ Implement core features based on the user stories defined in Sprint 3:
 
 - As a homebuyer, I want to have a mortgage calculator to predict my expenses if I am purchasing a house.
 - As a homebuyer/renter, I want to have bookmarks where I can save houses for fast access. 
-- As a homebuyer/renter/broker, I want to have a page that displays my personal information
+- As a homebuyer/renter/broker, I want to have a page that displays my personal information.
 
 ### Task Breakdown
 Google Drive link: https://docs.google.com/spreadsheets/d/1T_t2dLrwL4bC3lLbDsDAWBCk0wdvmERVRwpEuV6OzHQ/edit?usp=sharing
@@ -21,6 +21,7 @@ Google Drive link: https://docs.google.com/spreadsheets/d/1T_t2dLrwL4bC3lLbDsDAW
 
 ### Sprint 4 Timeline
 Google Drive link: https://docs.google.com/spreadsheets/d/1HXm1MmaUV2qNhHiaYk5Ms2B77XGF1YTYeNYh0WygpFc/edit?usp=sharing
+
 <img width="574" alt="image" src="https://github.com/ENG-stiens/ENG-stiens-soen341projectF2023/assets/133712441/cd36e1b3-1bf0-414b-8e98-b4dfa2c01f23">
 
 <br>
